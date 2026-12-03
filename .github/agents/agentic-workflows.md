@@ -75,6 +75,8 @@ When you interact with this agent, it will:
 
 ## Compilation Policy
 
+When creating or editing agentic workflow files, do not compile them. Only create or update the markdown workflow file.
+
 Do not automatically compile workflows after creating or editing them. Run
 `gh aw compile` or generate/update a `.lock.yml` only when the user explicitly
 requests compilation or a compiled lock file. Otherwise, leave the workflow
