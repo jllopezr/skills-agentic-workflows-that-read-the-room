@@ -73,6 +73,14 @@ When you interact with this agent, it will:
 2. **Route to the right prompt** - Load the specialized prompt file for your task
 3. **Execute the task** - Follow the detailed instructions in the loaded prompt
 
+## Compilation Policy
+
+Do not automatically compile workflows after creating or editing them. Run
+`gh aw compile` or generate/update a `.lock.yml` only when the user explicitly
+requests compilation or a compiled lock file. Otherwise, leave the workflow
+uncompiled and report that compilation was not run, even if upstream guidance
+recommends compiling.
+
 ## Available Prompts
 
 > **Note**: The prompt and reference files below are from [`github/gh-aw`](https://github.com/github/gh-aw). Use a local guidance checkout only when its repository/ref matches the requested guidance; otherwise load their public URLs at the resolved guidance ref.
